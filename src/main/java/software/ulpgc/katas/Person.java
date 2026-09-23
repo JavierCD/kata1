@@ -1,14 +1,7 @@
 package software.ulpgc.katas;
 
-public class Person {
-    private final String name;
+import java.time.LocalDate;
 
+public record Person (String name, LocalDate birthday) {
 
-    public Person(String name) {
-        this.name = name;
-    }
-
-    public String name() {
-        return name;
-    }
 }
